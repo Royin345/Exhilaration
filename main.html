@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Exhilaration</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="main-site">
+
+  <!-- NAV -->
+  <nav class="site-nav" id="siteNav">
+    <div class="nav-inner">
+      <a href="#home" class="nav-logo">EXHILARATION</a>
+      <ul class="nav-links">
+        <li><a href="#home"   class="nav-link active">Home</a></li>
+        <li><a href="#about"  class="nav-link">About</a></li>
+        <li><a href="#music"  class="nav-link">Music</a></li>
+        <li><a href="#events" class="nav-link">Events</a></li>
+      </ul>
+      <button class="change-theme-btn" id="changeThemeBtn">Change Theme</button>
+      <button class="nav-hamburger" id="navHamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="#home"   class="mobile-link">Home</a>
+      <a href="#about"  class="mobile-link">About</a>
+      <a href="#music"  class="mobile-link">Music</a>
+      <a href="#events" class="mobile-link">Events</a>
+      <button class="change-theme-btn mobile-theme-btn" id="changeThemeBtnMobile">Change Theme</button>
+    </div>
+  </nav>
+
+  <!-- ===================== HOME ===================== -->
+  <section id="home" class="page-section hero-section">
+    <div class="hero-bg">
+      <div class="hero-particles" id="heroParticles"></div>
+    </div>
+    <div class="hero-content">
+      <p class="hero-eyebrow">Welcome to the rave</p>
+      <h1 class="hero-title">EXHILARATION</h1>
+      <p class="hero-names">DJYou &amp; Reia</p>
+      <p class="hero-tagline">Where sound becomes energy and energy becomes everything.</p>
+      <div class="hero-btns">
+        <a href="#music"  class="btn btn-primary">Our Music</a>
+        <a href="#events" class="btn btn-outline">Book Us</a>
+      </div>
+    </div>
+    <div class="hero-equalizer" id="heroEqualizer">
+      <div class="eq-bar"></div><div class="eq-bar"></div><div class="eq-bar"></div>
+      <div class="eq-bar"></div><div class="eq-bar"></div><div class="eq-bar"></div>
+      <div class="eq-bar"></div><div class="eq-bar"></div><div class="eq-bar"></div>
+      <div class="eq-bar"></div><div class="eq-bar"></div><div class="eq-bar"></div>
+    </div>
+    <a href="#about" class="scroll-down-arrow" aria-label="Scroll down">&#8964;</a>
+  </section>
+
+  <!-- ===================== ABOUT ===================== -->
+  <section id="about" class="page-section about-section">
+    <div class="section-inner">
+      <div class="section-heading">
+        <span class="section-tag">Who We Are</span>
+        <h2 class="section-title">The Duo Behind the Drop</h2>
+      </div>
+
+      <div class="about-grid">
+
+        <div class="dj-card" id="djYouCard">
+          <div class="dj-avatar dj-you-avatar">
+            <span class="dj-avatar-letter">Y</span>
+            <div class="avatar-ring"></div>
+          </div>
+          <div class="dj-info">
+            <h3 class="dj-name">DJYou</h3>
+            <p class="dj-role">The Energy | Live Performance</p>
+            <p class="dj-bio">
+              With roots stretching back to the early 2010s Atlanta rave scene, DJYou is the driving force
+              behind the Exhilaration live experience. Inspired by the high-speed euphoria of UK Hardcore
+              and the legendary raves of the era, he specializes in high-energy sets that prioritize crowd
+              connection and stage presence. For DJYou, it's not just about playing tracks; it's about
+              curating a specific atmosphere that keeps the "PLUR" spirit alive on the dance floor.
+            </p>
+            <div class="dj-tags">
+              <span>UK Hardcore</span><span>Live Performance</span><span>PLUR</span>
+            </div>
+            <div class="dj-links">
+              <a href="https://soundcloud.com/dj-you-1" class="dj-link" target="_blank" rel="noopener">SoundCloud</a>
+              <a href="https://www.facebook.com/djyou345/" class="dj-link" target="_blank" rel="noopener">Facebook</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="about-center">
+          <div class="plus-symbol">+</div>
+          <p class="about-together">
+            Together, <strong>Exhilaration</strong> is more than music: it's a movement.
+            Born from a shared obsession with energy, rhythm, and the feeling of a crowd
+            that absolutely <em>loses it</em>.
+          </p>
+        </div>
+
+        <div class="dj-card" id="reiaCard">
+          <div class="dj-avatar dj-reia-avatar">
+            <span class="dj-avatar-letter">R</span>
+            <div class="avatar-ring"></div>
+          </div>
+          <div class="dj-info">
+            <h3 class="dj-name">Reia</h3>
+            <p class="dj-role">The Sound | Production Specialist</p>
+            <p class="dj-bio">
+              The technical architect of the Exhilaration sound, Reia transitioned from the decks to the
+              studio to focus on the evolution of Hardcore. While a skilled DJ in his own right, his true
+              passion lies in production, crafting the heavy-hitting kicks and melodic synth lines that
+              define the duo's signature style. His meticulous approach to sound design ensures that every
+              Exhilaration set is backed by professional-grade energy and original innovation.
+            </p>
+            <div class="dj-tags">
+              <span>Production</span><span>Sound Design</span><span>Hardcore</span>
+            </div>
+            <div class="dj-links">
+              <a href="https://reia-music.bandcamp.com" class="dj-link" target="_blank" rel="noopener">Bandcamp</a>
+              <a href="https://www.youtube.com/@REIAMusic" class="dj-link" target="_blank" rel="noopener">YouTube</a>
+              <a href="https://www.instagram.com/reia_musics/" class="dj-link" target="_blank" rel="noopener">Instagram</a>
+              <a href="https://music.apple.com/us/artist/reia/1486014416" class="dj-link" target="_blank" rel="noopener">Apple Music</a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== MUSIC ===================== -->
+  <section id="music" class="page-section music-section">
+    <div class="section-inner">
+      <div class="section-heading">
+        <span class="section-tag">Sounds</span>
+        <h2 class="section-title">Music &amp; Mixes</h2>
+      </div>
+
+      <!-- Featured Track -->
+      <div class="featured-track">
+
+        <div class="featured-art-wrap">
+          <div class="featured-art-bg"></div>
+          <div class="feat-ring feat-ring-1"></div>
+          <div class="feat-ring feat-ring-2"></div>
+          <div class="feat-ring feat-ring-3"></div>
+          <button class="featured-play-btn" id="featuredPlayBtn" aria-label="Play The Exertion Algorithm">
+            <span class="feat-icon">▶</span>
+          </button>
+        </div>
+
+        <div class="featured-info">
+          <span class="featured-label">Featured Track</span>
+          <h3 class="featured-title">The Exertion Algorithm</h3>
+          <p class="featured-meta">DJYou &middot; Exhilaration</p>
+          <p class="featured-genre">Happy Hardcore</p>
+          <div class="featured-waveform" id="featuredWaveform">
+            <div class="fw-bar"></div><div class="fw-bar"></div><div class="fw-bar"></div>
+            <div class="fw-bar"></div><div class="fw-bar"></div><div class="fw-bar"></div>
+            <div class="fw-bar"></div><div class="fw-bar"></div><div class="fw-bar"></div>
+            <div class="fw-bar"></div><div class="fw-bar"></div><div class="fw-bar"></div>
+            <div class="fw-bar"></div><div class="fw-bar"></div><div class="fw-bar"></div>
+            <div class="fw-bar"></div><div class="fw-bar"></div><div class="fw-bar"></div>
+            <div class="fw-bar"></div><div class="fw-bar"></div>
+          </div>
+          <div class="featured-btns">
+            <button class="btn btn-primary" id="featPlayMainBtn">&#9654; Play</button>
+            <a href="https://soundcloud.com/dj-you-1/the-exertion-algorithm" class="btn btn-outline" target="_blank" rel="noopener">SoundCloud &#8599;</a>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Platform Links -->
+      <div class="music-platforms">
+        <p class="platforms-label">Find us on</p>
+        <div class="platform-group">
+          <span class="platform-name">DJYou</span>
+          <div class="platform-links">
+            <a href="https://soundcloud.com/dj-you-1" class="platform-link" target="_blank" rel="noopener">SoundCloud</a>
+            <a href="https://www.facebook.com/djyou345/" class="platform-link" target="_blank" rel="noopener">Facebook</a>
+          </div>
+        </div>
+        <div class="platform-group">
+          <span class="platform-name">Reia</span>
+          <div class="platform-links">
+            <a href="https://reia-music.bandcamp.com" class="platform-link" target="_blank" rel="noopener">Bandcamp</a>
+            <a href="https://www.youtube.com/@REIAMusic" class="platform-link" target="_blank" rel="noopener">YouTube</a>
+            <a href="https://www.instagram.com/reia_musics/" class="platform-link" target="_blank" rel="noopener">Instagram</a>
+            <a href="https://music.apple.com/us/artist/reia/1486014416" class="platform-link" target="_blank" rel="noopener">Apple Music</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===================== EVENTS / BOOKINGS ===================== -->
+  <section id="events" class="page-section events-section">
+    <div class="section-inner">
+      <div class="section-heading">
+        <span class="section-tag">Live</span>
+        <h2 class="section-title">Events &amp; Bookings</h2>
+      </div>
+
+      <div class="events-layout">
+
+        <!-- Upcoming Events -->
+        <div class="events-list">
+          <h3 class="events-subheading">Upcoming Shows</h3>
+
+          <div class="event-item">
+            <div class="event-date">
+              <span class="event-day">14</span>
+              <span class="event-month">JUN</span>
+            </div>
+            <div class="event-details">
+              <h4 class="event-name">PULSE FESTIVAL 2025</h4>
+              <p class="event-venue">Warehouse 23 · Chicago, IL</p>
+              <p class="event-time">Stage 2 · 11PM – 1AM</p>
+            </div>
+            <a href="#" class="event-ticket-btn">Tickets</a>
+          </div>
+
+          <div class="event-item">
+            <div class="event-date">
+              <span class="event-day">28</span>
+              <span class="event-month">JUN</span>
+            </div>
+            <div class="event-details">
+              <h4 class="event-name">NEON NIGHTS</h4>
+              <p class="event-venue">Club Axiom · Detroit, MI</p>
+              <p class="event-time">Main Floor · 10PM – 2AM</p>
+            </div>
+            <a href="#" class="event-ticket-btn">Tickets</a>
+          </div>
+
+          <div class="event-item">
+            <div class="event-date">
+              <span class="event-day">19</span>
+              <span class="event-month">JUL</span>
+            </div>
+            <div class="event-details">
+              <h4 class="event-name">UNDERGROUND RAVE 009</h4>
+              <p class="event-venue">Location TBA · NYC</p>
+              <p class="event-time">Set TBA · All Night</p>
+            </div>
+            <a href="#" class="event-ticket-btn">Info</a>
+          </div>
+
+          <div class="event-item">
+            <div class="event-date">
+              <span class="event-day">02</span>
+              <span class="event-month">AUG</span>
+            </div>
+            <div class="event-details">
+              <h4 class="event-name">EXHILARATION LIVE SET</h4>
+              <p class="event-venue">Outpost Rooftop · Los Angeles, CA</p>
+              <p class="event-time">Rooftop Stage · 9PM – Midnight</p>
+            </div>
+            <a href="#" class="event-ticket-btn">Tickets</a>
+          </div>
+        </div>
+
+        <!-- Booking Form -->
+        <div class="booking-form-wrap">
+          <h3 class="events-subheading">Book Exhilaration</h3>
+          <form class="booking-form" id="bookingForm" novalidate>
+            <div class="form-group">
+              <label for="bookName">Your Name</label>
+              <input type="text" id="bookName" placeholder="Full Name" autocomplete="name" />
+            </div>
+            <div class="form-group">
+              <label for="bookEmail">Email</label>
+              <input type="email" id="bookEmail" placeholder="you@example.com" autocomplete="email" />
+            </div>
+            <div class="form-group">
+              <label for="bookEvent">Event Name</label>
+              <input type="text" id="bookEvent" placeholder="e.g. Club Night, Festival..." />
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="bookDate">Date</label>
+                <input type="date" id="bookDate" />
+              </div>
+              <div class="form-group">
+                <label for="bookType">Event Type</label>
+                <select id="bookType">
+                  <option value="">Select...</option>
+                  <option>Club Night</option>
+                  <option>Festival</option>
+                  <option>Happy Hardcore Event</option>
+                  <option>Private Event</option>
+                  <option>Warehouse / Rave</option>
+                  <option>Other</option>
+                </select>
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="bookMessage">Message</label>
+              <textarea id="bookMessage" rows="4" placeholder="Tell us about your event, venue, vibe..."></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full">Send Booking Request</button>
+            <p class="form-note">We'll get back to you within 48 hours.</p>
+          </form>
+          <div class="form-success" id="formSuccess">
+            <div class="success-icon">✓</div>
+            <h4>Request Sent!</h4>
+            <p>We'll be in touch within 48 hours. Stay loud.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p class="footer-logo">EXHILARATION</p>
+      <p class="footer-names">DJYou &amp; Reia</p>
+      <div class="footer-links">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#music">Music</a>
+        <a href="#events">Events</a>
+      </div>
+      <p class="footer-copy">&copy; 2025 Exhilaration. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Flash overlay -->
+  <div class="flash-overlay" id="flashOverlay"></div>
+
+  <!-- ===================== STICKY AUDIO PLAYER ===================== -->
+  <div class="sticky-player" id="stickyPlayer" aria-label="Audio player" role="region">
+    <div class="sp-progress-strip">
+      <div class="sp-progress-fill" id="spProgressFill"></div>
+    </div>
+    <div class="sp-inner">
+      <div class="sp-left">
+        <div class="sp-art" id="spArt"></div>
+        <div class="sp-track-info">
+          <span class="sp-title">The Exertion Algorithm</span>
+          <span class="sp-artist">DJYou &middot; Exhilaration</span>
+        </div>
+      </div>
+      <div class="sp-center">
+        <button class="sp-play-btn" id="spPlayBtn" aria-label="Play or pause">
+          <span id="spPlayIcon">&#9654;</span>
+        </button>
+      </div>
+      <div class="sp-right">
+        <span class="sp-time" id="spTime">0:00</span>
+        <button class="sp-close-btn" id="spCloseBtn" aria-label="Close player">&#10005;</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Hidden SoundCloud Widget (controlled via JS) -->
+  <iframe id="scPlayer"
+    src="https://w.soundcloud.com/player/?url=https%3A//soundcloud.com/dj-you-1/the-exertion-algorithm&auto_play=false&hide_related=true&show_comments=false&show_user=false&show_reposts=false&visual=false"
+    allow="autoplay"
+    scrolling="no" frameborder="no"
+    style="position:fixed;top:-200px;left:-200px;width:1px;height:1px;pointer-events:none;">
+  </iframe>
+
+  <script src="https://w.soundcloud.com/player/api.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
